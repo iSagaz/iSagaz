@@ -38,6 +38,7 @@ Utilizo este GitHub para documentar minha evolução, desenvolver projetos prát
 | [**Spotify**](https://github.com/iSagaz/Spotify) | 	Recriação da interface do Spotify, com foco em organização de componentes e desenvolvimento front-end. |
 | [**PORTFOLIO**](https://github.com/iSagaz/PORTFOLIO) | Site pessoal desenvolvido para apresentar meus projetos e minha evolução na programação. |
 | [**Pedra, Papel e Tesoura**](https://github.com/iSagaz/Pedra-Papel-e-Tesoura) | Jogo interativo desenvolvido com HTML, CSS e JavaScript, com escolhas dinâmicas e identificação do vencedor. |
+| [**Valora**](https://github.com/iSagaz/Valora) | Comparador de produtos e preços com busca dinâmica, consumo de API e visualização de dados em gráficos. |
 
 <br>
 
