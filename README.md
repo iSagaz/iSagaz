@@ -39,6 +39,7 @@ Utilizo este GitHub para documentar minha evolução, desenvolver projetos prát
 | [**PORTFOLIO**](https://github.com/iSagaz/PORTFOLIO) | Site pessoal desenvolvido para apresentar meus projetos e minha evolução na programação. |
 | [**Pedra, Papel e Tesoura**](https://github.com/iSagaz/Pedra-Papel-e-Tesoura) | Jogo interativo desenvolvido com HTML, CSS e JavaScript, com escolhas dinâmicas e identificação do vencedor. |
 | [**Valora**](https://github.com/iSagaz/Valora) | Comparador de produtos e preços com busca dinâmica, consumo de API e visualização de dados em gráficos. |
+| [**Mario Jump**](https://github.com/iSagaz/Mario-Jump) | Jogo interativo inspirado no clássico Super Mario, desenvolvido com HTML, CSS e JavaScript. Implementa mecânica de pulo, detecção de colisões, controle de partida e sistema de reinicialização.|
 
 <br>
 
