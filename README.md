@@ -42,6 +42,7 @@ Utilizo este GitHub para documentar minha evolução, desenvolver projetos prát
 | [**Valora**](https://github.com/iSagaz/Valora) | Comparador de produtos e preços com busca dinâmica, consumo de API e visualização de dados em gráficos. |
 | [**Mario Jump**](https://github.com/iSagaz/Mario-Jump) | Jogo interativo inspirado no clássico Super Mario, desenvolvido com HTML, CSS e JavaScript. Implementa mecânica de pulo, detecção de colisões, controle de partida e sistema de reinicialização.|
 | [**Google Tradutor**](https://github.com/iSagaz/Google-Tradutor) | Aplicação web de tradução de textos entre diferentes idiomas, desenvolvida com React e Tailwind CSS, integrada à API MyMemory para realizar traduções em tempo real. |
+| [**Chat em Tempo Real**](https://github.com/iSagaz/Bate-Papo) | Aplicação de bate-papo com comunicação instantânea entre usuários utilizando WebSockets e Node.js. |
 
 <br>
 
