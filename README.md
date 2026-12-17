@@ -50,7 +50,7 @@ Utilizo este GitHub para documentar minha evolução, desenvolver projetos prát
 
 | Projeto | Descrição |
 | :-- | :-- |
-| [**Dashboards Power BI**](https://github.com/iSagaz/Dashboards-PowerBI) | Coleção de dashboards desenvolvidos no Power BI Desktop, envolvendo tratamento de dados com Power Query, análise de indicadores e visualização de informações para diferentes áreas de negócio. |
+| [**Dashboards Power BI**](https://github.com/iSagaz/Dashboards-PowerBI) | Coleção de 4 dashboards desenvolvidos no Power BI Desktop, envolvendo tratamento de dados com Power Query, análise de indicadores e visualização de informações para diferentes áreas de negócio. |
 
 <br>
 
