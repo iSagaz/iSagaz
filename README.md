@@ -91,8 +91,9 @@ Utilizo este GitHub para documentar minha evolução, desenvolver projetos prát
 
 | Categoria | Tecnologias |
 |---|---|
-| Linguagens e desenvolvimento | HTML5 · CSS3 · JavaScript · React · Java · Python · Node.js |
-| Ferramentas e tecnologias | Git e GitHub · APIs · Express · Inteligência Artificial Generativa · Groq API · Power BI · Power Query |
+| Linguagens de programação | JavaScript · Java · Python |
+| Desenvolvimento web e runtimes | HTML5 · CSS3 · React · Node.js · Express |
+| Ferramentas e tecnologias | Git e GitHub · APIs · Inteligência Artificial Generativa · Groq API · Power BI · Power Query |
 
 <br>
 
