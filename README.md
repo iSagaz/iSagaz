@@ -45,6 +45,12 @@ Utilizo este GitHub para documentar minha evolução, desenvolver projetos prát
 | [**Bate Papo**](https://github.com/iSagaz/Bate-Papo) | Aplicação de bate-papo com comunicação instantânea entre usuários utilizando WebSockets e Node.js. |
 
 <br>
+### 📊 Análise de dados e Business Intelligence
+
+| Projeto | Descrição |
+|---|---|
+| [Dashboards Power BI](https://github.com/iSagaz/Dashboards-PowerBI) | Coleção de quatro dashboards desenvolvidos no Power BI Desktop, envolvendo tratamento de dados com Power Query e visualização de indicadores para análise de diferentes áreas de negócio. |
+
 
 ## 📚 Projetos de aprendizagem
 
