@@ -45,6 +45,7 @@ Utilizo este GitHub para documentar minha evolução, desenvolver projetos prát
 | [**Bate Papo**](https://github.com/iSagaz/Bate-Papo) | Aplicação de bate-papo com comunicação instantânea entre usuários utilizando WebSockets e Node.js. |
 
 <br>
+
 ### 📊 Análise de dados e Business Intelligence
 
 | Projeto | Descrição |
