@@ -44,19 +44,6 @@ Utilizo este GitHub para documentar minha evolução, desenvolver projetos prát
 | [**Google Tradutor**](https://github.com/iSagaz/Google-Tradutor) | Aplicação web de tradução de textos entre diferentes idiomas, desenvolvida com React e Tailwind CSS, integrada à API MyMemory para realizar traduções em tempo real. |
 | [**Bate Papo**](https://github.com/iSagaz/Bate-Papo) | Aplicação de bate-papo com comunicação instantânea entre usuários utilizando WebSockets e Node.js. |
 
-<br>
-|---|---|
-| [NexoraAI](https://github.com/iSagaz/NexoraAI) | Gerador de landing pages a partir de comandos em texto, utilizando inteligência artificial. |
-| [CodeFix](https://github.com/iSagaz/CodeFix) | Assistente de análise de código com IA que identifica erros de programação. |
-| [Nexum](https://github.com/iSagaz/Nexum) | Plataforma que conecta estudantes a mentores voluntários para auxiliar no aprendizado. |
-| [GTA6](https://github.com/iSagaz/GTA6) | Projeto web com foco em interface, estrutura visual e desenvolvimento front-end. |
-| [Spotify](https://github.com/iSagaz/Spotify) | Recriação da interface do Spotify, com foco em organização de componentes e desenvolvimento front-end. |
-| [PORTFOLIO](https://github.com/iSagaz/PORTFOLIO) | Site pessoal desenvolvido para apresentar meus projetos e minha evolução na programação. |
-| [Pedra, Papel e Tesoura](https://github.com/iSagaz/Pedra-Papel-e-Tesoura) | Jogo interativo desenvolvido com HTML, CSS e JavaScript, com escolhas dinâmicas e identificação do vencedor. |
-| [Valora](https://github.com/iSagaz/Valora) | Comparador de produtos e preços com busca dinâmica, consumo de API e visualização de dados em gráficos. |
-| [Mario Jump](https://github.com/iSagaz/Mario-Jump) | Jogo interativo inspirado no clássico Super Mario, desenvolvido com HTML, CSS e JavaScript. Implementa mecânica de pulo, detecção de colisões, controle de partida e sistema de reinicialização. |
-| [Google Tradutor](https://github.com/iSagaz/Google-Tradutor) | Aplicação web de tradução de textos entre diferentes idiomas, desenvolvida com React e Tailwind CSS, integrada à API MyMemory para realizar traduções em tempo real. |
-| [Bate Papo](https://github.com/iSagaz/Bate-Papo) | Aplicação de bate-papo com comunicação instantânea entre usuários utilizando WebSockets e Node.js. |
 
 ### 📊 Análise de dados e Business Intelligence
 
